@@ -1,4 +1,5 @@
 process markdups {
+    conda 'bioconda::samtools'
     container 'glebusasha/bwa_samtools'
     publishDir 'results/markdups'
     tag "$sid"
