@@ -5,4 +5,6 @@ Template for the variant calling pipeline as part of the nextflow course. The ma
 
 Added:
 
+run command: 
+nextflow run . -profile apptainer
 
